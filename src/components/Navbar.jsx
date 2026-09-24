@@ -42,7 +42,7 @@ export default function Navbar() {
                     <div className="lg:hidden">
                         <button 
                             onClick={() => setIsOpen(!isOpen)} 
-                            className={`transition-transform duration-300 ease-in-out  ${isOpen ? "rotate-90" : "rotate-0"}`}
+                            className={`transition-transform duration-300 ease-in-out text-[#cbdefa] hover:text-white ${isOpen ? "rotate-90" : "rotate-0"}`}
                         >
                             {isOpen ? (
                                 <X className="w-6 h-6" />
@@ -53,7 +53,7 @@ export default function Navbar() {
                     </div>
                 </div>
 
-                <div className={`${isOpen ? 'block' : 'hidden'}`}>
+                <div className={`${isOpen ? 'block transition-transform duration-300 ease-in-out' : 'hidden transition-transform duration-300 ease-in-out'}`}>
                     <ul className="lg:hidden">
                         <li className="p-3 hover:text-white cursor-pointer">Home</li>
                         <li className="p-3 hover:text-white cursor-pointer">Projects</li>
