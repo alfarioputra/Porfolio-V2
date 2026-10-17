@@ -23,7 +23,7 @@ export default function Background() {
         
         <div style={{ width: '100%', height: '600px', position: 'relative' }}>
             <Aurora
-                colorStops={["#4c7575","#3490de","#00b8a9"]}
+                colorStops={["#00b8a9","#4c7575","#00b8a9"]}
                 amplitude={2.5}
                 blend={0.5}
                 height={0.3}
