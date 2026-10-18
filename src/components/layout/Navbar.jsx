@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import rio from '../../assets/rio.webp'
 
 export default function Navbar() {
     const [scrolled, setScrolled] = useState(false)
@@ -25,9 +24,9 @@ export default function Navbar() {
                     ? "bg-[#1B1D1C50] backdrop-blur-xl"
                     : "bg-transparent"
             }`}>
-                <div className="flex justify-between items-center lg:justify-between p-3">
+                <div className="flex justify-between items-center max-w-6xl mx-auto lg:justify-between p-3">
                     <div className="flex items-center justify-center">
-                        <h1 className="p-3 font-bold text-gray-200 hover:text-white cursor-pointer">Alfario</h1>
+                        <h1 className="py-3 font-bold text-gray-200 hover:text-white cursor-pointer">Alfario</h1>
                     </div>
 
                     {/* desktop */}
