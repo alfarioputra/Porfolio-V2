@@ -19,9 +19,9 @@ export default function Navbar() {
         <header className="sticky top-0 z-10">
             <nav className={`fixed w-full top-0 transition-all duration-500 ${
                 isOpen
-                    ? "bg-[#1b1d1c50] backdrop-blur-xl"
+                    ? "bg-[#1b1d1c50] backdrop-blur-xs"
                     : scrolled
-                    ? "bg-[#1B1D1C50] backdrop-blur-xl"
+                    ? "bg-[#1B1D1C50] backdrop-blur-xs"
                     : "bg-transparent"
             }`}>
                 <div className="flex justify-between items-center max-w-5xl mx-auto lg:justify-between p-3">
@@ -58,8 +58,6 @@ export default function Navbar() {
                         <li className="p-3 text-gray-200 hover:text-white cursor-pointer">About</li>
                     </ul>
                 </div>
-
-                
             </nav>
         </header>
     )
