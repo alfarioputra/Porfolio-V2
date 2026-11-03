@@ -17,7 +17,7 @@ export default function Navbar() {
 
     return (
         <header className="sticky top-0 z-10">
-            <nav className={`fixed w-full top-0 transition-all duration-500 ${
+            <nav className={`w-full backdrop-blur-xs transition-all duration-500 ${
                 isOpen
                     ? "bg-[#1b1d1c50] backdrop-blur-xs"
                     : scrolled
