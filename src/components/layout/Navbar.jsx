@@ -15,9 +15,8 @@ export default function Navbar() {
 
     const scrollToSection = (e, href) => {
         e.preventDefault();
-        const section = document.querySelector(href);
-        if (section) {
-            const top = section.offsetTop - 100;
+        if (href) {
+            const top = href.offsetTop - 100;
             window.scrollTo({
                 top: top,
                 behavior: "smooth"
@@ -62,7 +61,7 @@ export default function Navbar() {
                                 >
                                     <span
                                         className={`relative z-10 transition-colors duration-300 ${
-                                            activeSection === item.href.substring(1)
+                                            activeSection === item.label
                                                 ? "text-blue-300 bg-clip-text font-semibold"
                                                 : "text-gray-300 group-hover:text-blue-300"
                                         }`}
@@ -71,7 +70,7 @@ export default function Navbar() {
                                     </span>
                                     <span
                                         className={`absolute bottom-0 left-0 w-full h-0.5 bg-blue-300 rounded-full transform origin-left transition-transform duration-300 ${
-                                            activeSection === item.href.substring(1)
+                                            activeSection === item.label
                                                 ? "scale-x-100"
                                                 : "scale-x-0 group-hover:scale-x-100"
                                         }`}
@@ -104,7 +103,7 @@ export default function Navbar() {
                                 href={item.href}
                                 onClick={(e) => scrollToSection(e, item.href)}
                                 className={`block px-4 py-3 text-lg font-medium transition-all duration-300 ease ${
-                                    activeSection === item.href.substring(1)
+                                    activeSection === item.label
                                     ? "text-blue-300 bg-clip-text font-semibold"
                                     : "text-gray-300 hover:text-blue-300"
                                 }`}
