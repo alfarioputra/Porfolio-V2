@@ -5,12 +5,14 @@ import cardFront from '../assets/card-front.png'
 export default function IdCard() {
     const [anchor, setAnchor] = useState('center')
     const [strapLength, setStrapLength] = useState(0.6)
+    const [size, setSize] = useState(0.6)
 
     useEffect(() => {
         const mediaQuery = window.matchMedia('(min-width: 640px)')
         const updateLayout = () => {
             setAnchor(mediaQuery.matches ? 'right' : 'center')
-            setStrapLength(mediaQuery.matches ? 0.3 : 0.6)
+            setStrapLength(mediaQuery.matches ? 0.4 : 0.6)
+            setSize(mediaQuery.matches ? 0.5 : 0.6)
         }
 
         updateLayout()
@@ -31,7 +33,7 @@ export default function IdCard() {
                         orientation="portrait"
                         finish="glossy"
                         cornerRadius={0.2}
-                        size={0.6}
+                        size={size}
                         anchor={anchor}
                         strapLength={strapLength}
                         strapColor="#111111"
