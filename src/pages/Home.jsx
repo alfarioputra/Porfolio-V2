@@ -3,12 +3,22 @@ import TextType from '../components/TextType'
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import CTAButton from '../components/CTAButton'
 import IdCard from '../components/IdCard';
+import SocialLinks from '../components/SocialLinks';
+import Github from '../assets/social/github.svg'
+import Instagram from '../assets/social/instagram.svg'
+import Tiktok from '../assets/social/tiktok.svg'
 
 export default function Home() {
     const [isHover, setIsHover] = useState({
         project: false,
         contact: false
     })
+
+    const socialData = [
+        { icon: Github, link: "https://github.com/EkiZR", label: "GitHub Profile" },
+        { icon: Instagram, link: "https://www.instagram.com/ekizr_/?hl=id", label: "Instagram Profile" },
+        { icon: Tiktok, link: "https://www.tiktok.com/@ekizr", label: "TikTok Profile" }
+    ]
 
     return (
         <section className="max-w-5xl mx-auto flex flex-col md:flex-row-reverse px-3">
@@ -62,6 +72,12 @@ export default function Home() {
                             onMouseLeave={() => setIsHover((prev) => ({...prev, contact: false}))}
                             isHover={isHover.contact}
                         />
+                    </div>
+                    <div className="hidden pointer-events-auto sm:flex items-center gap-3.5 pt-3">
+                        <span className="text-xs font-bold tracking-widest text-[#5FA3FF]">FIND ME</span>
+                        {socialData.map((social, index) => (
+                            <SocialLinks key={index} {...social} />
+                        ))}
                     </div>
                 </div>
             </div>
