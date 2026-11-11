@@ -15,9 +15,9 @@ export default function Home() {
     })
 
     const socialData = [
-        { icon: Github, link: "https://github.com/EkiZR", label: "GitHub Profile" },
-        { icon: Instagram, link: "https://www.instagram.com/ekizr_/?hl=id", label: "Instagram Profile" },
-        { icon: Tiktok, link: "https://www.tiktok.com/@ekizr", label: "TikTok Profile" }
+        { icon: Github, link: "https://github.com/alfarioputra", label: "GitHub Profile" },
+        { icon: Instagram, link: "https://www.instagram.com/alfarioputraaa/?hl=id", label: "Instagram Profile" },
+        { icon: Tiktok, link: "https://www.tiktok.com/@riptype?is_from_webapp=1&sender_device=pc", label: "TikTok Profile" }
     ]
 
     return (
