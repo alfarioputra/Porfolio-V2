@@ -2,6 +2,7 @@ import Navbar from './components/layout/Navbar.jsx'
 import Footer from './components/layout/Footer.jsx'
 import Home from './pages/Home.jsx'
 import Background from './components/Background.jsx'
+import About from './pages/About.jsx'
 
 export default function App() {
     return (
@@ -10,7 +11,10 @@ export default function App() {
             <Background />
             <div className='relative z-10'>
                 <Navbar />
-                <Home />
+                <main className='space-y-12 w-full'>
+                    <Home />
+                    <About />
+                </main>
             </div>
         </div>
         <Footer />
