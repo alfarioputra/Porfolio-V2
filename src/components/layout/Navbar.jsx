@@ -36,7 +36,7 @@ export default function Navbar() {
     }, []);
 
     return (
-        <header className="sticky top-0 z-10">
+        <header className="sticky top-0 z-20">
             <nav className={`w-full backdrop-blur-xs transition-all duration-500 ${
                 isOpen
                     ? "bg-[#1b1d1c50] backdrop-blur-xs"
@@ -46,7 +46,7 @@ export default function Navbar() {
             }`}>
                 <div className="flex justify-between items-center max-w-5xl mx-auto lg:justify-between p-3">
                     <div className="flex items-center justify-center">
-                        <h1 className="py-3 font-bold text-blue-300 cursor-pointer">Alfario</h1>
+                        <h1 className="py-3 text-xl font-bold text-blue-300 cursor-pointer">Alfario</h1>
                     </div>
 
                     {/* desktop */}
