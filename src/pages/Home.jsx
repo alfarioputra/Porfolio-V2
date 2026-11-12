@@ -17,7 +17,7 @@ export default function Home() {
     const socialData = [
         { icon: Github, link: "https://github.com/alfarioputra", label: "GitHub Profile" },
         { icon: Instagram, link: "https://www.instagram.com/alfarioputraaa/?hl=id", label: "Instagram Profile" },
-        { icon: Tiktok, link: "https://www.tiktok.com/@riptype?is_from_webapp=1&sender_device=pc", label: "TikTok Profile" }
+        { icon: Tiktok, link: "https://www.tiktok.com/@riptype?lang=id-IDk", label: "TikTok Profile" }
     ]
 
     return (
