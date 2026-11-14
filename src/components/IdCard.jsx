@@ -12,7 +12,7 @@ export default function IdCard() {
         const updateLayout = () => {
             setAnchor(mediaQuery.matches ? 'right' : 'center')
             setStrapLength(mediaQuery.matches ? 0.4 : 0.6)
-            setSize(mediaQuery.matches ? 0.5 : 0.6)
+            setSize(mediaQuery.matches ? 0.55 : 0.6)
         }
 
         updateLayout()
@@ -20,6 +20,8 @@ export default function IdCard() {
         
         return () => mediaQuery.removeEventListener('change', updateLayout)
     }, [])
+
+    console.log(size)
     
     
     return (
