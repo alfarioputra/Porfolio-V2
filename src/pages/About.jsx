@@ -1,5 +1,29 @@
 import Rio from '../assets/rio.webp'
 
+const ProfileImage = () => (
+        <div
+            className="relative group size-70 shrink-0"
+            data-aos="fade-up"
+            data-aos-duration="1000"
+        >
+            <div className="relative size-full overflow-hidden rounded-full transition-transform duration-700 group-hover:scale-105">
+                <div className="absolute inset-0 z-20 rounded-full border-4 border-white/20 transition-all duration-700 group-hover:scale-105 group-hover:border-white/40" />
+                <img
+                    src={Rio}
+                    alt="Profile"
+                    className="size-full object-cover transition-all duration-700 group-hover:scale-110 group-hover:rotate-2"
+                    loading="lazy"
+                />
+
+                <div className="absolute inset-0 z-20 hidden opacity-0 transition-all duration-700 group-hover:opacity-100 sm:block">
+                    <div className="absolute inset-0 -translate-x-full bg-linear-to-tr from-transparent via-white/20 to-transparent transition-transform duration-1000 group-hover:translate-x-full" />
+                    <div className="absolute inset-0 translate-y-full bg-linear-to-bl from-transparent via-white/10 to-transparent transition-transform delay-100 duration-1000 group-hover:-translate-y-full" />
+                    <div className="absolute inset-0 scale-0 rounded-full border-8 border-white/10 transition-transform duration-700 group-hover:scale-100" />
+                </div>
+            </div>
+        </div>
+)
+
 export default function About() {
     return (
         <section className="max-w-5xl mx-auto px-3">
@@ -8,9 +32,9 @@ export default function About() {
                 <p>A story of growth and discovery</p>
             </div>
             <div className='w-full flex flex-col items-center justify-center text-white space-y-6 lg:flex-row-reverse lg:gap-10 lg:space-y-0 lg:justify-between'>
-                <div className='size-70'>
-                    <img src={Rio} className='w-full h-full rounded-full object-cover' alt='profile img' />
-                </div>
+
+                <ProfileImage />
+                
                 <div className='space-y-6 lg:w-[65%]'>
                     <h2 className='flex flex-col font-bold text-3xl sm:text-4xl lg:text-5xl'>
                         <span className='text-blue-400'>Hello, I'm</span>
