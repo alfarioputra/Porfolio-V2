@@ -11,7 +11,7 @@ export default function IdCard() {
         const mediaQuery = window.matchMedia('(min-width: 640px)')
         const updateLayout = () => {
             setAnchor(mediaQuery.matches ? 'right' : 'center')
-            setStrapLength(mediaQuery.matches ? 0.4 : 0.6)
+            setStrapLength(mediaQuery.matches ? 0.4 : 0.55)
             setSize(mediaQuery.matches ? 0.55 : 0.6)
         }
 
@@ -20,13 +20,11 @@ export default function IdCard() {
         
         return () => mediaQuery.removeEventListener('change', updateLayout)
     }, [])
-
-    console.log(size)
     
     
     return (
         <section className='relative inset-0 top-0 w-full z-0'>
-            <div className='w-full h-160 pointer-events-auto'>
+            <div className='w-full h-200 md:h-160 pointer-events-auto'>
                 <div className='relative w-full h-full overflow-hidden touch-none'>
                     <Lanyard 
                         frontImage={cardFront} backImage="/card-back.png" strapImage="/band.png"
