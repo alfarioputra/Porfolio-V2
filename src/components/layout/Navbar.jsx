@@ -44,7 +44,7 @@ export default function Navbar() {
                     ? "bg-[#1B1D1C50] backdrop-blur-xs"
                     : "bg-transparent"
             }`}>
-                <div className="flex justify-between items-center max-w-5xl mx-auto lg:justify-between p-3">
+                <div className="flex justify-between items-center max-w-5xl mx-auto lg:justify-between p-3 xl:p-0">
                     <div className="flex items-center justify-center">
                         <h1 className="py-3 text-xl font-bold text-blue-300 cursor-pointer">Alfario</h1>
                     </div>
