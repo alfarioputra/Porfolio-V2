@@ -11,7 +11,7 @@ export default function App() {
             <Background />
             <div className='relative z-10'>
                 <Navbar />
-                <main className='space-y-12 w-full'>
+                <main className='space-y-30 w-full'>
                     <Home />
                     <About />
                 </main>
