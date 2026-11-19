@@ -1,7 +1,18 @@
-import Rio from '../assets/rio.webp'
 import Education from '../components/Education'
+import Experience from '../components/Experience'
+import Rio from '../assets/rio.webp'
 import man from '../assets/logo/logo-man.png'
 import mts from '../assets/logo/logo-mts.png'
+import dicoding from '../assets/logo/logo-dicoding.png'
+
+const educationData = [
+    { logo: man, school: "MAN 1 Kota Kediri", degree: "Madrasah Aliyah", period: "2024 - Sekarang" },
+    { logo: mts, school: "MTsN 2 Kota Kediri", degree: "Madrasah Tsanawiyah", period: "2021 - 2024" }
+]
+
+const experienceData = [
+    { logo: dicoding, school: "Dicoding Indonesia", degree: "Coding Camp 2.0 by DBS Foundation", status: "member", period: 2026 }
+]
 
 const ProfileImage = () => (
         <div
@@ -29,13 +40,8 @@ const ProfileImage = () => (
 
 export default function About() {
 
-    const educationData = [
-        { logo: man, school: "MAN 1 Kota Kediri", degree: "Madrasah Aliyah", period: "2024 - Sekarang" },
-        { logo: mts, school: "MTsN 2 Kota Kediri", degree: "Madrasah Tsanawiyah", period: "2021 - 2024" }
-    ]
-
     return (
-        <section className="max-w-5xl mx-auto px-3 md:p-0">
+        <section className="max-w-5xl mx-auto px-3 xl:p-0">
             <div className="flex flex-col gap-2 items-center text-white mb-10">
                 <h2 className="text-4xl font-bold sm:text-6xl">About Me</h2>
                 <p>A story of growth and discovery</p>
@@ -62,18 +68,32 @@ export default function About() {
                     </div>
                 </div>
             </div>
-            <section 
-                className="mt-24 text-white" aria-labelledby="education-heading"
-            >
-                <h3 
-                    id="education-heading" 
-                    className="mb-6 text-3xl font-bold sm:text-4xl">
-                        Education
-                </h3>
-                <div className='flex flex-col gap-4'>
-                    {educationData.map((education, index) => (
-                        <Education key={index} {...education} />
-                    ))}
+            <section className="grid grid-col-1 gap-5 sm:grid-cols-2 sm:gap-10 mt-16">
+                <div className='text-white'>
+                    <h3 
+                        id="education-heading" 
+                        className="mb-6 text-3xl font-bold sm:text-4xl"
+                        >
+                            Education
+                    </h3>
+                    <div className='flex flex-col gap-4'>
+                        {educationData.map((education, index) => (
+                            <Education key={index} {...education} />
+                        ))}
+                    </div>
+                </div>
+                <div className='text-white'>
+                    <h3 
+                        id="experience-heading" 
+                        className="mb-6 text-3xl font-bold sm:text-4xl"
+                        >
+                            Experience
+                    </h3>
+                    <div className='flex flex-col gap-4'>
+                        {experienceData.map((experience, index) => (
+                            <Experience key={index} {...experience} />
+                        ))}
+                    </div>
                 </div>
             </section>
         </section>
