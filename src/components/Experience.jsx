@@ -3,7 +3,7 @@ export default function Experience ({ logo, school, degree, status, period }) {
         <div>
             <div className="h-25 w-full flex items-center gap-5 rounded-xl border border-white/10 bg-white/5 py-4 px-5 backdrop-blur-sm transition-colors hover:border-white/40">
                 <div className="grid size-16 shrink-0 place-items-center rounded-lg text-zinc-400">
-                    <img src={logo} alt="logo school" />
+                    <img src={logo} alt="logo pengalaman" />
                 </div>
                 <div className="w-full">
                     <div className="flex justify-between">

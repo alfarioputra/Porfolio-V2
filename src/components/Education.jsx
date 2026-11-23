@@ -3,7 +3,7 @@ export default function Education({ logo, school, degree, period }) {
         <div>
             <div className="h-25 w-full flex items-center gap-5 rounded-xl border border-white/10 bg-white/5 py-4 px-5 backdrop-blur-sm transition-colors hover:border-white/40">
                 <div className="grid size-16 shrink-0 place-items-center rounded-lg text-zinc-400">
-                    <img src={logo} alt="logo" />
+                    <img src={logo} alt="logo sekolah" />
                 </div>
                 <div className="w-full flex flex-col">
                     <div className="flex justify-between">
