@@ -43,7 +43,7 @@ export default function Navbar() {
                 isOpen
                     ? "bg-[#1b1d1c50] backdrop-blur-xs"
                     : scrolled
-                    ? "bg-neutral-800/70 backdrop-blur-xl max-w-xl mx-auto md:rounded-full"
+                    ? "bg-[#1b1d1c50] backdrop-blur-xl max-w-xl mx-auto md:rounded-full md:bg-neutral-800/70"
                     : "bg-transparent"
             }`}>
                 <div className={`flex justify-between items-center max-w-5xl mx-auto py-3 px-5 lg:justify-between lg:px-0 
