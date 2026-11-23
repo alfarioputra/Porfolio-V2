@@ -36,28 +36,32 @@ export default function Navbar() {
     }, []);
 
     return (
-        <header className="sticky top-0 z-20">
-            <nav className={`w-full backdrop-blur-xs transition-all duration-500 ${
+        <header className={`sticky top-0 z-20 transition-[top] duration-500 ease-in-out
+            ${ scrolled ? "md:top-4" : "md:top-0" }
+        `}>
+            <nav className={`mx-auto w-full max-w-full backdrop-blur-xs transition-all duration-500 ease-in-out ${
                 isOpen
                     ? "bg-[#1b1d1c50] backdrop-blur-xs"
                     : scrolled
-                    ? "bg-[#1B1D1C50] backdrop-blur-xs"
+                    ? "bg-neutral-800/70 backdrop-blur-xl max-w-xl mx-auto md:rounded-full"
                     : "bg-transparent"
             }`}>
-                <div className="flex justify-between items-center max-w-5xl mx-auto lg:justify-between p-3 xl:p-0">
+                <div className={`flex justify-between items-center max-w-5xl mx-auto py-3 px-5 lg:justify-between lg:px-0 
+                    ${ scrolled ? "lg:px-5" : "lg:px-0 lg:py-5" } 
+                `}>
                     <div className="flex items-center justify-center">
-                        <h1 className="py-3 text-xl font-bold text-blue-300 cursor-pointer">Alfario</h1>
+                        <h1 className={`text-lg font-bold text-blue-300 cursor-pointer`}>Alfario</h1>
                     </div>
 
                     {/* desktop */}
                     <div className="hidden md:block">
-                        <div className="ml-8 flex items-center space-x-8">
+                        <div className="flex items-center space-x-8">
                             {navItems.map((item) => (
                                 <a
                                     key={item.label}
                                     href={item.href}
                                     onClick={(e) => scrollToSection(e, item.href)}
-                                    className="group relative px-1 py-2 text-sm font-medium"
+                                    className="group relative text-sm font-medium"
                                 >
                                     <span
                                         className={`relative z-10 transition-colors duration-300 ${
