@@ -43,11 +43,11 @@ export default function Navbar() {
                 isOpen
                     ? "bg-[#1b1d1c50] backdrop-blur-xs"
                     : scrolled
-                    ? "bg-[#1b1d1c50] backdrop-blur-xl max-w-xl mx-auto md:rounded-full md:bg-neutral-800/70"
+                    ? "bg-[#1b1d1c50] backdrop-blur-xl max-w-xl mx-auto md:rounded-full md:bg-neutral-800/80"
                     : "bg-transparent"
             }`}>
                 <div className={`flex justify-between items-center max-w-5xl mx-auto py-3 px-5 lg:justify-between lg:px-0 
-                    ${ scrolled ? "lg:px-5" : "lg:px-0 lg:py-5" } 
+                    ${ scrolled ? "lg:px-5" : "lg:px-0" } 
                 `}>
                     <div className="flex items-center justify-center">
                         <h1 className={`text-lg font-bold text-blue-300 cursor-pointer`}>Alfario</h1>
@@ -61,7 +61,7 @@ export default function Navbar() {
                                     key={item.label}
                                     href={item.href}
                                     onClick={(e) => scrollToSection(e, item.href)}
-                                    className="group relative text-sm font-medium"
+                                    className="group relative py-1 text-sm font-medium"
                                 >
                                     <span
                                         className={`relative z-10 transition-colors duration-300 ${
