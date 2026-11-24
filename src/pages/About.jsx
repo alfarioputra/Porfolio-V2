@@ -1,9 +1,12 @@
+import { useEffect } from 'react'
 import Education from '../components/Education'
 import Experience from '../components/Experience'
 import Rio from '../assets/rio.webp'
 import man from '../assets/logo/logo-man.png'
 import mts from '../assets/logo/logo-mts.png'
 import dicoding from '../assets/logo/logo-dicoding.png'
+import AOS from 'aos'
+import 'aos/dist/aos.css'
 
 const educationData = [
     { logo: man, school: "MAN 1 Kota Kediri", degree: "Madrasah Aliyah", period: "2024 - Sekarang" },
@@ -40,11 +43,23 @@ const ProfileImage = () => (
 
 export default function About() {
 
+    useEffect(() => {
+        const initAOS = () => {
+            AOS.init({
+                once: false
+            })
+        }
+
+        initAOS()
+        window.addEventListener('resize', initAOS)
+        return () => window.removeEventListener('resize', initAOS)
+    }, [])
+
     return (
         <section className="max-w-5xl mx-auto px-3 xl:p-0">
             <div className="flex flex-col gap-2 items-center text-white mb-10">
-                <h2 className="text-4xl font-bold sm:text-6xl">About Me</h2>
-                <p>A story of growth and discovery</p>
+                <h2 className="text-4xl font-bold sm:text-6xl" data-aos="zoom-in-up" data-aos-duration="600">About Me</h2>
+                <p data-aos="zoom-in-up" data-aos-duration="800">A story of growth and discovery</p>
             </div>
             <div className='w-full flex flex-col items-center justify-center text-white space-y-6 lg:flex-row-reverse lg:gap-10 lg:space-y-0 lg:justify-between'>
 
@@ -52,23 +67,35 @@ export default function About() {
                 
                 <div className='space-y-6 lg:w-[65%]'>
                     <h2 className='flex flex-col font-bold text-3xl sm:text-4xl lg:text-5xl'>
-                        <span className='text-blue-400'>Hello, I'm</span>
-                        Moch. Alfario Putra Lil Huda
+                        <span className='text-blue-400' data-aos="fade-right" data-aos-duration="1000">Hello, I'm</span>
+                        <span data-aos="fade-right" data-aos-duration="1300">Moch. Alfario Putra Lil Huda</span>
                     </h2>
                     <div className='space-y-2'>
-                        <p>
-                            You can call me Rio, siswa MAN 1 Kota Kediri. aku kenal dunia programming di awal tahun 2023 lewat tutorial HTML dan CSS di YouTube. Awalnya aku pikir bikin web itu gampang, tapi ekspetasi itu langsung patah ketika belajar JavaScript.
+                        <p data-aos="fade-right" data-aos-duration="1500">
+                            Bisa dipanggil Rio, siswa MAN 1 Kota Kediri. aku kenal dunia programming di awal tahun 2023 lewat tutorial di YouTube yang membahas tentang pemrograman web. Awalnya aku pikir bikin web itu gampang, tapi ekspetasi itu langsung patah ketika belajar JavaScript. Karena sering ngerasa stuck pas ketemu bug, error dan bingung mencari solusi, akhirnya aku sempat memutuskan untuk berhenti belajar coding.
                         </p>
-                        <p>
-                            Karena sering ngerasa stuck pas ketemu bug, error dan bingung mencari solusi, akhirnya aku sempat memutuskan untuk berhenti belajar coding.
-                        </p>
-                        <p>
-                            Di awal tahun 2026 ini rasa penasaranku buat ngulik coding muncul lagi. Kali ini aku belajar lebih terstruktur lewat platform seperti Dicoding dan TheOdinProject, serta memanfaatkan AI untuk membantu memahami logika yang sulit. Sekarang aku fokus mendalami Web Development.
+                        <p data-aos="fade-right" data-aos-duration="1700">
+                            Di awal tahun 2026 ini rasa penasaranku buat ngulik muncul lagi. Kali ini aku belajar secara otodidak lewat platform <a 
+                                className='transition duration-200 ease-in-out hover:text-blue-400'
+                                href='https://www.theodinproject.com/' 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                            >
+                                TheOdinProject
+                            </a> dan sempet memanfaatkan coding camp gratis dari <a 
+                                className='transition duration-200 ease-in-out hover:text-blue-400'
+                                href='https://www.theodinproject.com/' 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                            >
+                                Dicoding,
+                            </a> serta menggunakan AI untuk membantu memahami logika yang sulit. Sekarang aku fokus mendalami Web Development.
+
                         </p>
                     </div>
                 </div>
             </div>
-            <section className="grid grid-col-1 gap-5 sm:grid-cols-2 sm:gap-10 mt-16">
+            <section className="grid grid-col-1 gap-5 lg:grid-cols-2 lg:gap-10 mt-16">
                 <div className='text-white'>
                     <h3 
                         id="education-heading" 
