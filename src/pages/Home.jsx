@@ -43,7 +43,7 @@ export default function Home() {
             <div className='absolute w-full h-160 inset-0 z-0' fade>
                 <IdCard />
             </div>
-            <div className='grid w-full z-10 pointer-events-none pt-190 md:grid-cols-2 gap-4 md:pt-10'>
+            <div className='grid w-full z-10 pointer-events-none pt-190 md:grid-cols-2 gap-4 md:pt-20'>
                 <div className='space-y-4' data-aos="fade-right" data-aos-delay="200">
                     <h1 className="flex flex-col gap-2 text-5xl text-blue-50 font-bold tracking-tight sm:text-6xl lg:text-7xl" data-aos="fade-up" data-aos-delay="600">
                         Frontend
