@@ -5,12 +5,15 @@ export default function Experience ({ logo, school, degree, status, period }) {
                 <div className="grid size-16 shrink-0 place-items-center rounded-lg text-zinc-400">
                     <img src={logo} alt="logo pengalaman" />
                 </div>
-                <div className="w-full">
-                    <div className="flex justify-between">
-                        <h3 className="font-bold sm:text-lg">{school}</h3>
+
+                <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center justify-between gap-1">
+                        <h3 className="min-w-0 flex-1 font-bold leading-tight truncate sm:text-lg">
+                            {school}
+                        </h3>
                         <p>
                             <span 
-                                className="text-xs px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-zinc-400 font-medium"
+                                className="shrink-0 text-[10px] px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-zinc-400 font-medium text-xs"
                             >
                                 {period}
                             </span>
