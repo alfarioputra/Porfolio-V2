@@ -11,7 +11,7 @@ export default function Experience ({ logo, school, degree, status, period }) {
                         <h3 className="min-w-0 flex-1 font-bold leading-tight truncate sm:text-lg">
                             {school}
                         </h3>
-                        <p>
+                        <p className="hidden sm:flex items-center">
                             <span 
                                 className="shrink-0 text-[10px] px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-zinc-400 font-medium text-xs"
                             >
@@ -22,6 +22,13 @@ export default function Experience ({ logo, school, degree, status, period }) {
                     <div>
                         <p className="text-slate-300">{degree}</p>
                     </div>
+                    <p className="sm:hidden">
+                        <span 
+                            className="text-sm text-zinc-400 font-medium"
+                        >
+                            {period}
+                        </span>
+                    </p>
                 </div>
             </div>
         </div>
