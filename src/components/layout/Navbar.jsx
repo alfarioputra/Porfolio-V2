@@ -43,14 +43,14 @@ export default function Navbar() {
                 isOpen
                     ? "bg-[#1b1d1c50] backdrop-blur-xs"
                     : scrolled
-                    ? "bg-[#1b1d1c50] backdrop-blur-xl max-w-xl mx-auto md:rounded-full md:bg-neutral-800/80"
+                    ? "bg-[#1b1d1c50] backdrop-blur-xl max-w-xl mx-auto md:rounded-full md:shadow-[inset_3px_3px_6px_0_rgb(204,219,232),inset_-3px_-3px_6px_1px_rgba(255,255,255,0.5)] md:shadow-white/5style(navbar): refine pill shadow and blue accents0"
                     : "bg-transparent"
             }`}>
                 <div className={`flex justify-between items-center max-w-5xl mx-auto py-3 px-5 lg:justify-between lg:px-0 
                     ${ scrolled ? "lg:px-5" : "lg:px-0" } 
                 `}>
                     <div className="flex items-center justify-center">
-                        <h1 className={`text-lg font-bold text-blue-300 cursor-pointer`}>Alfario</h1>
+                        <h1 className={`text-lg font-bold text-blue-400 cursor-pointer`}>Alfario</h1>
                     </div>
 
                     {/* desktop */}
@@ -66,14 +66,14 @@ export default function Navbar() {
                                     <span
                                         className={`relative z-10 transition-colors duration-300 ${
                                             activeSection === item.label
-                                                ? "text-blue-300 bg-clip-text font-semibold"
-                                                : "text-gray-300 group-hover:text-blue-300"
+                                                ? "text-blue-400 bg-clip-text font-semibold"
+                                                : "text-gray-200 group-hover:text-blue-400"
                                         }`}
                                     >
                                         {item.label}
                                     </span>
                                     <span
-                                        className={`absolute bottom-0 left-0 w-full h-0.5 bg-blue-300 rounded-full transform origin-left transition-transform duration-300 ${
+                                        className={`absolute bottom-0 left-0 w-full h-0.5 bg-blue-400 rounded-full transform origin-left transition-transform duration-300 ${
                                             activeSection === item.label
                                                 ? "scale-x-100"
                                                 : "scale-x-0 group-hover:scale-x-100"
@@ -108,8 +108,8 @@ export default function Navbar() {
                                 onClick={(e) => scrollToSection(e, item.href)}
                                 className={`block px-4 py-3 text-lg font-medium transition-all duration-300 ease ${
                                     activeSection === item.label
-                                    ? "text-blue-300 bg-clip-text font-semibold"
-                                    : "text-gray-300 hover:text-blue-300"
+                                    ? "text-blue-400 bg-clip-text font-semibold"
+                                    : "text-gray-200 hover:text-blue-400"
                                 }`}
                                 style={{
                                     transitionDelay: `${index * 100}ms`,
