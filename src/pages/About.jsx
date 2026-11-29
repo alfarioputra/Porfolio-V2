@@ -9,12 +9,12 @@ import AOS from 'aos'
 import 'aos/dist/aos.css'
 
 const educationData = [
-    { logo: man, school: "MAN 1 Kota Kediri", degree: "Madrasah Aliyah", period: "2024 - Sekarang" },
-    { logo: mts, school: "MTsN 2 Kota Kediri", degree: "Madrasah Tsanawiyah", period: "2021 - 2024" }
+    { logo: man, school: "MAN 1 Kota Kediri", degree: "Madrasah Aliyah", period: "2024 - Sekarang", animation: "fade-up" },
+    { logo: mts, school: "MTsN 2 Kota Kediri", degree: "Madrasah Tsanawiyah", period: "2021 - 2024", animation: "fade-up", delay: 100 }
 ]
 
 const experienceData = [
-    { logo: dicoding, school: "Dicoding Indonesia", degree: "Coding Camp 2.0 by DBS Foundation", status: "member", period: 2026 }
+    { logo: dicoding, school: "Dicoding Indonesia", degree: "Coding Camp 2.0 by DBS Foundation", status: "member", period: 2026, animation: "fade-up", delay: 200 }
 ]
 
 const ProfileImage = () => (
