@@ -56,7 +56,7 @@ export default function About() {
     }, [])
 
     return (
-        <section className="max-w-5xl mx-auto px-3 xl:p-0">
+        <section className="max-w-6xl mx-auto px-3 xl:p-0">
             <div className="flex flex-col gap-2 items-center text-white mb-10">
                 <h2 className="text-4xl font-bold sm:text-6xl" data-aos="zoom-in-up" data-aos-duration="600">About Me</h2>
                 <p data-aos="zoom-in-up" data-aos-duration="800">A story of growth and discovery</p>
