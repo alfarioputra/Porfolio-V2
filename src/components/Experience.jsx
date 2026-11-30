@@ -13,7 +13,7 @@ export default function Experience ({ logo, school, degree, period, animation, d
                         </h3>
                         <p className="hidden sm:flex items-center">
                             <span 
-                                className="shrink-0 text-[10px] px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-zinc-400 font-medium text-xs"
+                                className="shrink-0 text-[10px] px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-zinc-400 font-medium sm:text-xs"
                             >
                                 {period}
                             </span>
