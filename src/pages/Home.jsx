@@ -39,7 +39,7 @@ export default function Home() {
     ]
 
     return (
-        <section className="max-w-5xl mx-auto flex flex-col md:flex-row-reverse px-3 xl:p-0">
+        <section className="max-w-6xl mx-auto flex flex-col md:flex-row-reverse px-3 xl:p-0">
             <div className='absolute w-full h-160 inset-0 z-0' fade>
                 <IdCard />
             </div>
