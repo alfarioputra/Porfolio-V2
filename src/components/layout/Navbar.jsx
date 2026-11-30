@@ -46,7 +46,7 @@ export default function Navbar() {
                     ? "bg-[#1b1d1c50] backdrop-blur-xl max-w-xl mx-auto md:rounded-full md:shadow-[inset_3px_3px_6px_0_rgb(204,219,232),inset_-3px_-3px_6px_1px_rgba(255,255,255,0.5)] md:shadow-white/5style(navbar): refine pill shadow and blue accents0"
                     : "bg-transparent"
             }`}>
-                <div className={`flex justify-between items-center max-w-5xl mx-auto py-3 px-5 lg:justify-between lg:px-0 
+                <div className={`flex justify-between items-center max-w-6xl mx-auto py-3 px-5 lg:justify-between lg:px-0 
                     ${ scrolled ? "lg:px-5" : "lg:px-0" } 
                 `}>
                     <div className="flex items-center justify-center">
