@@ -1,10 +1,12 @@
 import { useEffect } from 'react'
-import Education from '../components/Education'
-import Experience from '../components/Experience'
+import { CodeXml, Certificate, Award } from 'lucide-react'
 import Rio from '../assets/rio.webp'
 import man from '../assets/logo/logo-man.png'
 import mts from '../assets/logo/logo-mts.png'
 import dicoding from '../assets/logo/logo-dicoding.png'
+import Education from '../components/Education'
+import Experience from '../components/Experience'
+import StatCard from '../components/StatCard'
 import AOS from 'aos'
 import 'aos/dist/aos.css'
 
@@ -15,6 +17,32 @@ const educationData = [
 
 const experienceData = [
     { logo: dicoding, school: "Dicoding Indonesia", degree: "Coding Camp 2.0 by DBS Foundation", status: "member", period: 2026, animation: "fade-up", delay: 200 }
+]
+
+const statData = [
+    {
+        icon: CodeXml,
+        value: 2,
+        label: "Projects",
+        description: "Projects built",
+        animation: "fade-up"
+    },
+    {
+        icon: Certificate,
+        value: 4,
+        label: "Certificates",
+        description: "Skills validated",
+        animation: "fade-up",
+        delay: 200
+    },
+    {
+        icon: Award,
+        value: 1,
+        label: "Awards",
+        description: "Achievements attained",
+        animation: "fade-up",
+        delay: 400
+    }
 ]
 
 const ProfileImage = () => (
@@ -95,7 +123,7 @@ export default function About() {
                     </div>
                 </div>
             </div>
-            <section className="grid grid-col-1 gap-5 lg:grid-cols-2 lg:gap-10 mt-16">
+            <section className="grid grid-cols-1 gap-5 lg:grid-cols-2 lg:gap-10 mt-16">
                 <div className='text-white'>
                     <h3 
                         id="education-heading" 
@@ -123,6 +151,13 @@ export default function About() {
                     </div>
                 </div>
             </section>
+            <a>
+                <div className='grid grid-cols-1 sm:grid-cols-3 gap-5 mt-16 cursor-pointer'>
+                    {statData.map((stat) => (
+                        <StatCard key={stat.label} {...stat} />
+                    ))}
+                </div>
+            </a>
         </section>
     )
 }
