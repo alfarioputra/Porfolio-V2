@@ -20,7 +20,7 @@ export default function Experience ({ logo, school, degree, period, animation, d
                         </p>
                     </div>
                     <div>
-                        <p className="text-slate-300">{degree}</p>
+                        <p className="truncate text-slate-300 sm:line-clamp-2 sm:whitespace-normal">{degree}</p>
                     </div>
                     <p className="sm:hidden">
                         <span 
