@@ -1,4 +1,4 @@
-export default function Experience ({ logo, school, degree, period, animation, delay }) {
+export default function Experience ({ logo, experience, description, period, animation, delay }) {
     return (
         <div data-aos={animation} data-aos-delay={delay}>
             <div className="h-25 w-full flex items-center gap-5 rounded-xl border border-white/10 bg-white/5 py-4 px-5 backdrop-blur-sm transition-all duration-250 ease-in-out hover:border-white/40">
@@ -9,7 +9,7 @@ export default function Experience ({ logo, school, degree, period, animation, d
                 <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center justify-between gap-1">
                         <h3 className="min-w-0 flex-1 font-bold leading-tight truncate sm:text-lg">
-                            {school}
+                            {experience}
                         </h3>
                         <p className="hidden sm:flex items-center">
                             <span 
@@ -20,7 +20,7 @@ export default function Experience ({ logo, school, degree, period, animation, d
                         </p>
                     </div>
                     <div>
-                        <p className="truncate text-slate-300 sm:line-clamp-2 sm:whitespace-normal">{degree}</p>
+                        <p className="truncate text-slate-300 sm:line-clamp-2 sm:whitespace-normal">{description}</p>
                     </div>
                     <p className="sm:hidden">
                         <span 
