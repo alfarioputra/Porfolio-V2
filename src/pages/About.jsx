@@ -11,18 +11,40 @@ import AOS from 'aos'
 import 'aos/dist/aos.css'
 
 const educationData = [
-    { logo: man, school: "MAN 1 Kota Kediri", degree: "Madrasah Aliyah", period: "2024 - Sekarang", animation: "fade-up" },
-    { logo: mts, school: "MTsN 2 Kota Kediri", degree: "Madrasah Tsanawiyah", period: "2021 - 2024", animation: "fade-up", delay: 100 }
+    {
+        logo: man,
+        school: "MAN 1 Kota Kediri",
+        degree: "Madrasah Aliyah",
+        period: "2024 - Sekarang",
+        animation: "fade-up",
+        delay: 100
+    },
+    {
+        logo: mts,
+        school: "MTsN 2 Kota Kediri",
+        degree: "Madrasah Tsanawiyah",
+        period: "2021 - 2024",
+        animation: "fade-up",
+        delay: 200
+    }
 ]
 
 const experienceData = [
-    { logo: dicoding, school: "Dicoding Indonesia", degree: "Coding Camp 2.0 by DBS Foundation", status: "member", period: 2026, animation: "fade-up", delay: 200 }
+    {
+        logo: dicoding,
+        experience: "Dicoding Indonesia",
+        description: "Coding Camp 2.0 by DBS Foundation",
+        status: "Student",
+        period: 2026,
+        animation: "fade-up",
+        delay: 300
+    }
 ]
 
 const statData = [
     {
         icon: CodeXml,
-        value: 2,
+        value: 3,
         label: "Projects",
         description: "Projects built",
         animation: "fade-up"
@@ -128,7 +150,8 @@ export default function About() {
                     <h3 
                         id="education-heading" 
                         className="mb-6 text-3xl font-bold sm:text-4xl"
-                        >
+                        data-aos="fade-up"
+                    >
                             Education
                     </h3>
                     <div className='flex flex-col gap-4'>
@@ -141,7 +164,9 @@ export default function About() {
                     <h3 
                         id="experience-heading" 
                         className="mb-6 text-3xl font-bold sm:text-4xl"
-                        >
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                    >
                             Experience
                     </h3>
                     <div className='flex flex-col gap-4'>
