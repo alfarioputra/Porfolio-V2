@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
-import TextType from '../components/TextType'
 import { ArrowRight, ExternalLink } from 'lucide-react';
-import CTAButton from '../components/CTAButton'
-import IdCard from '../components/IdCard';
-import SocialLinks from '../components/SocialLinks';
 import Github from '../assets/social/github.svg'
 import Instagram from '../assets/social/instagram.svg'
 import Tiktok from '../assets/social/tiktok.svg'
+import TextType from '../components/TextType'
+import CTAButton from '../components/CTAButton'
+import IdCard from '../components/IdCard';
+import SocialLinks from '../components/SocialLinks';
 import AOS from 'aos'
 import 'aos/dist/aos.css'
 
