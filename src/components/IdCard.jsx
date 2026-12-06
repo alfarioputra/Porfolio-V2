@@ -12,7 +12,7 @@ export default function IdCard() {
         const updateLayout = () => {
             setAnchor(mediaQuery.matches ? 'right' : 'center')
             setStrapLength(mediaQuery.matches ? 0.4 : 0.55)
-            setSize(mediaQuery.matches ? 0.55 : 0.6)
+            setSize(mediaQuery.matches ? 0.55 : 0.58)
         }
 
         updateLayout()
