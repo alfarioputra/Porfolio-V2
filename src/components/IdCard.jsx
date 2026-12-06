@@ -25,7 +25,7 @@ export default function IdCard() {
     return (
         <section className='relative inset-0 top-0 w-full z-0'>
             <div className='w-full h-200 md:h-160 pointer-events-auto'>
-                <div className='relative w-full h-full overflow-hidden touch-none'>
+                <div className='relative w-full h-full overflow-hidden'>
                     <Lanyard 
                         frontImage={cardFront} backImage="/card-back.png" strapImage="/band.png"
                         imageFit="cover"
