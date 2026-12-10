@@ -3,6 +3,7 @@ import Footer from './components/layout/Footer.jsx'
 import Home from './pages/Home.jsx'
 import Background from './components/Background.jsx'
 import About from './pages/About.jsx'
+import Portfolio from './pages/Portfolio.jsx'
 
 export default function App() {
     return (
@@ -14,6 +15,7 @@ export default function App() {
                 <main className='space-y-30 w-full'>
                     <Home />
                     <About />
+                    <Portfolio />
                 </main>
             </div>
         </div>
