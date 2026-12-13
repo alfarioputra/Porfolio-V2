@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import Lanyard from '../components/Lanyard'
-import cardFront from '../assets/card-front.png'
+import cardFront from '../assets/card-front.webp'
 
 export default function IdCard() {
     const [anchor, setAnchor] = useState('center')
