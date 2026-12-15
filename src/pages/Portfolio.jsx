@@ -7,7 +7,9 @@ export default function Portfolio() {
                 <h2 className="text-5xl font-bold sm:text-7xl">Portfolio</h2>
             </div>
 
-            <TabPanel />
+            <div className="max-w-4xl mx-auto flex justify-center items-center">
+                <TabPanel />
+            </div>
         </section>
     )
 }
