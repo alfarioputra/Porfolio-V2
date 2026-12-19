@@ -1,9 +1,6 @@
-import { useState } from "react"
 import { CodeXml, Certificate, Award, Boxes } from "lucide-react"
 
-export default function TabPanel() {
-    const [activeTab, setActiveTab] = useState("Projects")
-
+export default function TabPanel({ activeTab, onTabChange }) {
     const tabs = [
         { label: "Projects", icon: CodeXml },
         { label: "Certificates", icon: Certificate },
@@ -18,8 +15,8 @@ export default function TabPanel() {
                     key={label}
                     type="button"
                     aria-pressed={activeTab === label}
-                    onClick={() => setActiveTab(label)}
-                    className={`flex flex-col w-full items-center justify-center gap-1 rounded-lg px-2 py-3 text-[10px] font-semibold transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 sm:px-4 sm:py-4 sm:text-base ${
+                    onClick={() => onTabChange(label)}
+                    className={`flex flex-col w-full items-center justify-center gap-1 rounded-lg px-2 py-3 text-[11px] font-semibold transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400 sm:px-4 sm:py-4 sm:text-base ${
                         activeTab === label
                             ? "bg-[#2C67ED] text-white shadow-[0_6px_20px_rgba(44,103,237,0.3)] hover:cursor-pointer"
                             : "text-slate-400 hover:cursor-pointer hover:text-slate-100"
