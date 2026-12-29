@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import TabPanel from "../components/TabPanel";
-import CardProjects from "../components/CardProjects";
 import { supabase } from "../lib/supabase";
+import TabPanel from "../components/TabPanel";
+import CardProject from "../components/CardProject";
+import CardCertificate from "../components/CardCertificate";
 
 export default function Portfolio() {
     const [activeTab, setActiveTab] = useState("Projects")
@@ -36,8 +37,12 @@ export default function Portfolio() {
                     activeTab === "Projects" ? (
                         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                             {projects.map((project) => (
-                                <CardProjects key={project.id} {...project} />
+                                <CardProject key={project.id} {...project} />
                             ))}
+                        </div>
+                    ) : activeTab === "Certificates" ? (
+                        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                            <CardCertificate />
                         </div>
                     ) : (
                         <div className="w-full text-white flex justify-center mt-16">
