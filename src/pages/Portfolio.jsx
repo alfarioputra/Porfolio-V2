@@ -22,8 +22,6 @@ export default function Portfolio() {
         fetchData()
     }, [])
 
-    console.log(projects)
-
     return (
         <section className="mx-auto max-w-6xl space-y-8 px-4 sm:px-6 lg:px-0">
             <div className="text-white text-center">
